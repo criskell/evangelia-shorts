@@ -59,7 +59,7 @@ export const ENV_VARS: readonly EnvVarSpec[] = [
   },
   {
     key: "EDGE_VOICE",
-    hint: "Edge voice: Antonio, Francisca or ThalitaMultilingual",
+    hint: "Edge voice: Antonio, ThalitaMultilingual or Francisca",
     withoutIt: "Without it, the Antonio voice is used.",
     secret: false,
     fallback: "pt-BR-AntonioNeural",
