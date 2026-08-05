@@ -13,7 +13,7 @@ npm install
 npm run tui
 ```
 
-Pick a verse and press enter. No API key is required for the first video.
+Type a reference and press enter. No API key is required for the first video.
 
 ![The studio screen of the terminal interface](screenshot.png)
 
@@ -22,10 +22,12 @@ Three screens, cycled with `ctrl+b`: studio, library and environment. The enviro
 ## CLI
 
 ```bash
-npm run gen -- --theme esperanca
 npm run gen -- --lookup "Rm 11.33-36"
+npm run gen -- --lookup "Mateus 26:39" --theme fe
 npm run gen -- --text "..." --reference "Salmos 94:18"
 ```
+
+The theme steers the footage and music search, not the verse.
 
 Videos land in `out/`. Every render is recorded in `data/library.db` with its caption and publication status.
 
