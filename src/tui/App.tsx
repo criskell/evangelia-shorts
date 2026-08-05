@@ -17,8 +17,8 @@ import {
   publicationFor,
 } from "../core/library/records.ts";
 import { PALETTE } from "../domain/palette.ts";
-import type { Theme, Verse } from "../domain/verse.ts";
-import { THEMES, isFromTheme } from "../domain/verse.ts";
+import type { Theme } from "../domain/verse.ts";
+import { THEMES } from "../domain/verse.ts";
 import type { Workspace } from "../pipeline/workspace.ts";
 import type { GenerationEvent } from "../protocol.ts";
 import type { GenerationHandle } from "./generation.ts";
@@ -90,7 +90,6 @@ const THEME_OPTIONS: SelectOption[] = [
 ];
 
 type AppProps = {
-  readonly verses: readonly Verse[];
   readonly workspace: Workspace;
   readonly settings: Settings;
   readonly backgroundDirectory: string | null;
@@ -104,7 +103,6 @@ const progressBar = (ratio: number): string => {
 };
 
 export const App = ({
-  verses,
   workspace,
   settings: initialSettings,
   backgroundDirectory,
@@ -143,11 +141,6 @@ export const App = ({
     [backgroundDirectory, translations],
   );
 
-  const shown = useMemo(
-    () => (theme === null ? verses : verses.filter(isFromTheme(theme))),
-    [verses, theme],
-  );
-
   const settingOptions = useMemo<SelectOption[]>(
     () =>
       SETTING_FIELDS.map((field) => ({
@@ -155,11 +148,6 @@ export const App = ({
         description: "",
       })),
     [settings, context],
-  );
-
-  const verseOptions = useMemo<SelectOption[]>(
-    () => shown.map((verse) => ({ name: verse.reference, description: "" })),
-    [shown],
   );
 
   const libraryOptions = useMemo<SelectOption[]>(
@@ -244,8 +232,7 @@ export const App = ({
     });
   };
 
-  const typing =
-    screen === "studio" && pane === "input" && source.mode !== "curated";
+  const typing = screen === "studio" && pane === "input";
 
   useKeyboard((key) => {
     if (key.name === "c" && key.ctrl) {
@@ -319,8 +306,7 @@ export const App = ({
     }
 
     if (key.name === "tab") {
-      const fieldCount =
-        source.mode === "text" ? 3 : source.mode === "bible" ? 2 : 0;
+      const fieldCount = source.mode === "text" ? 3 : 2;
 
       if (pane === "input" && fieldIndex + 1 < fieldCount) {
         setFieldIndex((current) => current + 1);
@@ -563,71 +549,45 @@ export const App = ({
 
       <box flexDirection="row" flexGrow={1} marginTop={1}>
         <box flexDirection="column" width="46%">
-          {source.mode === "curated" ? (
-            <box
-              border
-              borderColor={pane === "input" ? COLORS.accent : COLORS.border}
-              title={`verses (${shown.length})`}
-              flexGrow={1}
-            >
-              <select
-                key={theme ?? ALL_THEMES}
-                options={verseOptions}
-                flexGrow={1}
-                focused={pane === "input"}
-                showDescription={false}
-                wrapSelection
-                selectedTextColor={COLORS.accent}
-                onChange={(index) =>
-                  setSource((current) => ({
-                    ...current,
-                    curatedReference: shown[index]?.reference ?? null,
-                  }))
-                }
-                onSelect={generate}
-              />
-            </box>
-          ) : (
-            <box
-              border
-              borderColor={pane === "input" ? COLORS.accent : COLORS.border}
-              title={source.mode === "bible" ? "reference" : "free text"}
-              flexGrow={1}
-              flexDirection="column"
-            >
+          <box
+            border
+            borderColor={pane === "input" ? COLORS.accent : COLORS.border}
+            title={source.mode === "bible" ? "reference" : "free text"}
+            flexGrow={1}
+            flexDirection="column"
+          >
+            <input
+              placeholder={
+                source.mode === "bible" ? "João 3:16" : "Provérbios 3:5"
+              }
+              value={source.reference}
+              focused={pane === "input" && fieldIndex === 0}
+              onInput={(value) =>
+                setSource((current) => ({ ...current, reference: value }))
+              }
+            />
+            {source.mode === "text" && (
               <input
-                placeholder={
-                  source.mode === "bible" ? "João 3:16" : "Provérbios 3:5"
-                }
-                value={source.reference}
-                focused={pane === "input" && fieldIndex === 0}
+                placeholder="verse text"
+                value={source.text}
+                focused={pane === "input" && fieldIndex === 1}
                 onInput={(value) =>
-                  setSource((current) => ({ ...current, reference: value }))
+                  setSource((current) => ({ ...current, text: value }))
                 }
               />
-              {source.mode === "text" && (
-                <input
-                  placeholder="verse text"
-                  value={source.text}
-                  focused={pane === "input" && fieldIndex === 1}
-                  onInput={(value) =>
-                    setSource((current) => ({ ...current, text: value }))
-                  }
-                />
-              )}
-              <input
-                placeholder="reflection (empty = written by the model)"
-                value={source.reflection}
-                focused={
-                  pane === "input" &&
-                  fieldIndex === (source.mode === "text" ? 2 : 1)
-                }
-                onInput={(value) =>
-                  setSource((current) => ({ ...current, reflection: value }))
-                }
-              />
-            </box>
-          )}
+            )}
+            <input
+              placeholder="reflection (empty = written by the model)"
+              value={source.reflection}
+              focused={
+                pane === "input" &&
+                fieldIndex === (source.mode === "text" ? 2 : 1)
+              }
+              onInput={(value) =>
+                setSource((current) => ({ ...current, reflection: value }))
+              }
+            />
+          </box>
 
           <box
             border

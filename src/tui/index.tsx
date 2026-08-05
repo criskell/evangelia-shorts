@@ -2,7 +2,6 @@
 import { createCliRenderer } from "@opentui/core";
 import { createRoot } from "@opentui/react";
 import { loadEnvironmentFile, readConfig } from "../infra/config.ts";
-import { loadVerses } from "../infra/content/verse-repository.ts";
 import { defaultWorkspace } from "../pipeline/workspace.ts";
 import { createBibleApiGateway } from "../infra/bible/bible-api.ts";
 import { ensureEnvFile } from "../infra/config/env-store.ts";
@@ -13,13 +12,6 @@ const workspace = defaultWorkspace();
 const createdEnv = ensureEnvFile(workspace.envFile, workspace.envExampleFile);
 
 loadEnvironmentFile();
-
-const verses = await loadVerses(workspace.versesFile);
-
-if (!verses.ok) {
-  process.stderr.write(`✖ ${verses.error}\n`);
-  process.exit(1);
-}
 
 const config = readConfig(process.env);
 const listed = await createBibleApiGateway().listTranslations();
@@ -41,7 +33,6 @@ const settings: Settings = {
 
 createRoot(renderer).render(
   <App
-    verses={verses.value}
     workspace={workspace}
     settings={settings}
     backgroundDirectory={config.backgroundDirectory}
