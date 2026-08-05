@@ -33,7 +33,9 @@ const REFLECTION_SYSTEM = [
   "Você escreve a reflexão falada de um short cristão brasileiro sobre um versículo.",
   "Três a quatro frases, em português do Brasil, na segunda pessoa, para ser lida em voz alta em cerca de quinze segundos.",
   "Tom de cuidado pastoral: nada de promessa de prosperidade, nada de culpa, nada de jargão religioso vazio.",
-  "Fale só do que o versículo realmente diz. Não cite outro versículo nem invente contexto histórico.",
+  "Abra explicando, em uma frase, o que acontece na própria passagem: quem fala, com quem e em que momento.",
+  "Use apenas o contexto imediato do trecho, e só o que for certo. Não especule, não invente detalhe histórico nem cite outro versículo.",
+  "Depois mostre o que isso significa para quem ouve hoje, sem forçar aplicação que o texto não sustenta.",
   "Sem saudação, sem despedida, sem citar a referência de novo.",
 ].join(" ");
 
