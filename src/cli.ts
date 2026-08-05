@@ -24,6 +24,7 @@ const CLI_OPTIONS = {
   reflection: { type: "string" },
   translation: { type: "string" },
   background: { type: "string" },
+  "background-credit": { type: "string" },
   "background-dir": { type: "string" },
   soundtrack: { type: "string" },
   out: { type: "string" },
@@ -44,6 +45,7 @@ type CliValues = {
   readonly reflection?: string | undefined;
   readonly translation?: string | undefined;
   readonly background?: string | undefined;
+  readonly "background-credit"?: string | undefined;
   readonly "background-dir"?: string | undefined;
   readonly soundtrack?: string | undefined;
   readonly out?: string | undefined;
@@ -240,6 +242,7 @@ const runGenerate = async (
       translation: source.value.translation,
       music: values["no-music"] !== true,
       localBackground: values.background ?? null,
+      localBackgroundCredit: values["background-credit"] ?? null,
       backgroundDirectory:
         values["background-dir"] ?? studio.config.backgroundDirectory,
       localSoundtrack: values.soundtrack ?? null,

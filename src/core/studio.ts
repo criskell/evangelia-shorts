@@ -32,6 +32,7 @@ export type GenerationRequest = {
   readonly translation: string | null;
   readonly music: boolean;
   readonly localBackground: string | null;
+  readonly localBackgroundCredit: string | null;
   readonly backgroundDirectory: string | null;
   readonly localSoundtrack: string | null;
   readonly seed: number;
@@ -187,6 +188,7 @@ export const createStudio = (
         {
           verse: request.verse,
           localBackground: request.localBackground,
+          localBackgroundCredit: request.localBackgroundCredit,
           backgroundDirectory: request.backgroundDirectory,
           soundtrack: soundtrack.ok ? soundtrack.value : null,
         },

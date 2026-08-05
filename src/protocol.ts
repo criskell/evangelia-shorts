@@ -8,6 +8,7 @@ export const CLI_FLAGS = {
   reflection: "--reflection",
   translation: "--translation",
   background: "--background",
+  backgroundCredit: "--background-credit",
   backgroundDirectory: "--background-dir",
   soundtrack: "--soundtrack",
   noMusic: "--no-music",

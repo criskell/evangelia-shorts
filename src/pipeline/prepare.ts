@@ -29,9 +29,12 @@ export type PreparationDependencies = {
 export type PreparationRequest = {
   readonly verse: Verse;
   readonly localBackground: string | null;
+  readonly localBackgroundCredit: string | null;
   readonly backgroundDirectory: string | null;
   readonly soundtrack: ResolvedSoundtrack | null;
 };
+
+const LOCAL_BACKGROUND_CREDIT = "local";
 
 type NarrationTake = {
   readonly src: string;
@@ -83,13 +86,14 @@ const describeBackground = async (
 const adoptLocalBackground = async (
   localPath: string,
   cacheDirectory: string,
+  credit: string,
 ): Promise<Result<ShortBackground>> => {
   try {
     const fileName = basename(localPath);
     await mkdir(cacheDirectory, { recursive: true });
     await copyFile(localPath, join(cacheDirectory, fileName));
 
-    return succeed(await describeBackground(fileName, cacheDirectory, "local"));
+    return succeed(await describeBackground(fileName, cacheDirectory, credit));
   } catch {
     return fail(`Could not use the local background ${localPath}.`);
   }
@@ -99,6 +103,7 @@ const adoptDirectoryBackground = async (
   directory: string,
   verse: Verse,
   cacheDirectory: string,
+  credit: string,
 ): Promise<Result<ShortBackground>> => {
   let entries: readonly string[];
 
@@ -118,7 +123,7 @@ const adoptDirectoryBackground = async (
 
   const chosen = pickBySeed(candidates, hashToSeed(verse.reference));
 
-  return adoptLocalBackground(join(directory, chosen), cacheDirectory);
+  return adoptLocalBackground(join(directory, chosen), cacheDirectory, credit);
 };
 
 const fetchThemedBackground = async (
@@ -166,9 +171,14 @@ const resolveBackground = async (
   dependencies: PreparationDependencies,
 ): Promise<Result<ShortBackground>> => {
   const { cacheDirectory } = dependencies.workspace;
+  const credit = request.localBackgroundCredit ?? LOCAL_BACKGROUND_CREDIT;
 
   if (request.localBackground !== null) {
-    return adoptLocalBackground(request.localBackground, cacheDirectory);
+    return adoptLocalBackground(
+      request.localBackground,
+      cacheDirectory,
+      credit,
+    );
   }
 
   if (request.backgroundDirectory !== null) {
@@ -176,6 +186,7 @@ const resolveBackground = async (
       request.backgroundDirectory,
       request.verse,
       cacheDirectory,
+      credit,
     );
   }
 
