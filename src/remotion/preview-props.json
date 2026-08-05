@@ -1,244 +1,438 @@
 {
   "verse": {
-    "reference": "Romanos 11:33-36",
-    "text": "Ó profundidade das riquezas, tanto da sabedoria, como da ciência de Deus! Quão insondáveis são os seus juízos, e quão inescrutáveis os seus caminhos! Pois, quem jamais conheceu a mente do Senhor? ou quem se fez seu conselheiro? Ou quem lhe deu primeiro a ele, para que lhe seja recompensado? Porque dele, e por ele, e para ele, são todas as coisas; glória, pois, a ele eternamente. Amém."
+    "reference": "Mateus 26:39",
+    "text": "E adiantando-se um pouco, prostrou-se com o rosto em terra e orou, dizendo: Meu Pai, se é possível, passa de mim este cálice; todavia, não seja como eu quero, mas como tu queres."
   },
   "background": {
-    "kind": "video",
-    "src": "cache/21cec79776a3eb9e.mp4",
-    "credit": "Lucas Leonel Suárez",
-    "durationMs": 16618.333
+    "kind": "image",
+    "src": "cache/gethsemane-tronco.jpg",
+    "credit": "Oldest olive tree in the Garden of Gethsemane, American Colony Photo Dept. / Matson Collection, Library of Congress (matpc.07512) — domínio público",
+    "durationMs": null
   },
   "verseNarration": {
-    "src": "cache/romanos-11-33-36-versiculo.mp3",
-    "durationMs": 35256
+    "src": "cache/mateus-26-39-versiculo.mp3",
+    "durationMs": 18912
   },
   "reflectionNarration": {
-    "src": "cache/romanos-11-33-36-reflexao.mp3",
-    "durationMs": 11640
+    "src": "cache/mateus-26-39-reflexao.mp3",
+    "durationMs": 23664
   },
   "captions": [
     {
-      "startMs": 100,
-      "endMs": 1137.5,
+      "startMs": 104.333,
+      "endMs": 1422.291,
       "words": [
         {
-          "text": "Paulo",
-          "startMs": 100,
-          "endMs": 450
+          "text": "Naquela",
+          "startMs": 104.333,
+          "endMs": 620.624
         },
         {
-          "text": "passa",
-          "startMs": 462.5,
-          "endMs": 825
+          "text": "noite",
+          "startMs": 634.25,
+          "endMs": 1041.875
         },
         {
-          "text": "onze",
-          "startMs": 837.5,
-          "endMs": 1137.5
+          "text": "no",
+          "startMs": 1300,
+          "endMs": 1422.291
         }
       ]
     },
     {
-      "startMs": 1150,
-      "endMs": 2600,
+      "startMs": 1435.875,
+      "endMs": 3079.916,
       "words": [
         {
-          "text": "capítulos",
-          "startMs": 1150,
-          "endMs": 1737.5
+          "text": "Getsêmani",
+          "startMs": 1435.875,
+          "endMs": 2169.583
         },
         {
-          "text": "tentando",
-          "startMs": 1750,
-          "endMs": 2137.5
+          "text": "Jesus",
+          "startMs": 2482.083,
+          "endMs": 2984.791
         },
         {
-          "text": "explicar",
-          "startMs": 2150,
-          "endMs": 2600
+          "text": "se",
+          "startMs": 2998.375,
+          "endMs": 3079.916
         }
       ]
     },
     {
-      "startMs": 2612.5,
-      "endMs": 3150,
+      "startMs": 3093.458,
+      "endMs": 4533.707,
       "words": [
         {
-          "text": "o",
-          "startMs": 2612.5,
-          "endMs": 2675
+          "text": "afasta",
+          "startMs": 3093.458,
+          "endMs": 3596.166
         },
         {
-          "text": "plano",
-          "startMs": 2687.5,
-          "endMs": 3012.5
+          "text": "dos",
+          "startMs": 3609.791,
+          "endMs": 3772.832
         },
         {
-          "text": "de",
-          "startMs": 3025,
-          "endMs": 3150
+          "text": "discípulos",
+          "startMs": 3786.416,
+          "endMs": 4533.707
         }
       ]
     },
     {
-      "startMs": 3162.5,
-      "endMs": 4300,
+      "startMs": 4791.833,
+      "endMs": 5552.75,
       "words": [
         {
-          "text": "Deus",
-          "startMs": 3162.5,
-          "endMs": 3512.5
+          "text": "se",
+          "startMs": 4791.833,
+          "endMs": 4941.291
+        },
+        {
+          "text": "prostra",
+          "startMs": 4954.875,
+          "endMs": 5444
+        },
+        {
+          "text": "em",
+          "startMs": 5457.625,
+          "endMs": 5552.75
+        }
+      ]
+    },
+    {
+      "startMs": 5566.291,
+      "endMs": 6286.416,
+      "words": [
+        {
+          "text": "terra",
+          "startMs": 5566.291,
+          "endMs": 5960.332
         },
         {
           "text": "e",
-          "startMs": 3812.5,
-          "endMs": 3875
+          "startMs": 5973.916,
+          "endMs": 6069.041
         },
         {
-          "text": "termina",
-          "startMs": 3887.5,
-          "endMs": 4300
+          "text": "ora",
+          "startMs": 6082.625,
+          "endMs": 6286.416
         }
       ]
     },
     {
-      "startMs": 4312.5,
-      "endMs": 5475,
+      "startMs": 6300,
+      "endMs": 7033.708,
       "words": [
         {
-          "text": "desistindo",
-          "startMs": 4312.5,
-          "endMs": 4862.5
+          "text": "ao",
+          "startMs": 6300,
+          "endMs": 6422.291
         },
+        {
+          "text": "Pai",
+          "startMs": 6435.875,
+          "endMs": 6694.041
+        },
+        {
+          "text": "antes",
+          "startMs": 6707.625,
+          "endMs": 7033.708
+        }
+      ]
+    },
+    {
+      "startMs": 7047.291,
+      "endMs": 7821.75,
+      "words": [
         {
           "text": "de",
-          "startMs": 4875,
-          "endMs": 4962.5
+          "startMs": 7047.291,
+          "endMs": 7142.416
         },
         {
-          "text": "explicar",
-          "startMs": 4975,
-          "endMs": 5475
+          "text": "ser",
+          "startMs": 7155.958,
+          "endMs": 7359.749
+        },
+        {
+          "text": "preso",
+          "startMs": 7373.375,
+          "endMs": 7821.75
         }
       ]
     },
     {
-      "startMs": 5487.5,
-      "endMs": 6200,
+      "startMs": 8763.583,
+      "endMs": 9714.666,
       "words": [
         {
-          "text": "para",
-          "startMs": 5487.5,
-          "endMs": 5675
+          "text": "Ele",
+          "startMs": 8763.583,
+          "endMs": 8994.541
         },
         {
-          "text": "começar",
-          "startMs": 5687.5,
-          "endMs": 6162.5
+          "text": "não",
+          "startMs": 9008.166,
+          "endMs": 9225.541
+        },
+        {
+          "text": "esconde",
+          "startMs": 9239.125,
+          "endMs": 9714.666
+        }
+      ]
+    },
+    {
+      "startMs": 9728.25,
+      "endMs": 10720.124,
+      "words": [
+        {
+          "text": "a",
+          "startMs": 9728.25,
+          "endMs": 9796.166
+        },
+        {
+          "text": "dor",
+          "startMs": 9809.791,
+          "endMs": 10054.374
+        },
+        {
+          "text": "pede",
+          "startMs": 10394.041,
+          "endMs": 10720.124
+        }
+      ]
+    },
+    {
+      "startMs": 10733.708,
+      "endMs": 11630.416,
+      "words": [
+        {
+          "text": "que",
+          "startMs": 10733.708,
+          "endMs": 10801.624
+        },
+        {
+          "text": "aquele",
+          "startMs": 10815.208,
+          "endMs": 11154.874
+        },
+        {
+          "text": "cálice",
+          "startMs": 11168.458,
+          "endMs": 11630.416
+        }
+      ]
+    },
+    {
+      "startMs": 11644.041,
+      "endMs": 12160.332,
+      "words": [
+        {
+          "text": "passe",
+          "startMs": 11644.041,
+          "endMs": 12160.332
+        }
+      ]
+    },
+    {
+      "startMs": 13097.833,
+      "endMs": 14646.75,
+      "words": [
+        {
+          "text": "Ainda",
+          "startMs": 13097.833,
+          "endMs": 13491.874
+        },
+        {
+          "text": "assim",
+          "startMs": 13505.416,
+          "endMs": 13899.457
+        },
+        {
+          "text": "entrega",
+          "startMs": 14157.625,
+          "endMs": 14646.75
+        }
+      ]
+    },
+    {
+      "startMs": 14660.333,
+      "endMs": 15448.374,
+      "words": [
+        {
+          "text": "a",
+          "startMs": 14660.333,
+          "endMs": 14687.499
+        },
+        {
+          "text": "decisão",
+          "startMs": 14701.083,
+          "endMs": 15230.958
+        },
+        {
+          "text": "nas",
+          "startMs": 15244.583,
+          "endMs": 15448.374
+        }
+      ]
+    },
+    {
+      "startMs": 15461.958,
+      "endMs": 16263.583,
+      "words": [
+        {
+          "text": "mãos",
+          "startMs": 15461.958,
+          "endMs": 15747.291
+        },
+        {
+          "text": "do",
+          "startMs": 15760.875,
+          "endMs": 15896.75
+        },
+        {
+          "text": "Pai",
+          "startMs": 15910.333,
+          "endMs": 16263.583
+        }
+      ]
+    },
+    {
+      "startMs": 17201.083,
+      "endMs": 18247.291,
+      "words": [
+        {
+          "text": "Você",
+          "startMs": 17201.083,
+          "endMs": 17554.333
+        },
+        {
+          "text": "também",
+          "startMs": 17567.916,
+          "endMs": 17961.957
+        },
+        {
+          "text": "pode",
+          "startMs": 17975.541,
+          "endMs": 18247.291
+        }
+      ]
+    },
+    {
+      "startMs": 18260.875,
+      "endMs": 18940.208,
+      "words": [
+        {
+          "text": "dizer",
+          "startMs": 18260.875,
+          "endMs": 18559.791
         },
         {
           "text": "a",
-          "startMs": 6175,
-          "endMs": 6200
-        }
-      ]
-    },
-    {
-      "startMs": 6212.5,
-      "endMs": 6562.5,
-      "words": [
-        {
-          "text": "adorar",
-          "startMs": 6212.5,
-          "endMs": 6562.5
-        }
-      ]
-    },
-    {
-      "startMs": 7425,
-      "endMs": 8175,
-      "words": [
-        {
-          "text": "Nem",
-          "startMs": 7425,
-          "endMs": 7725
+          "startMs": 18573.375,
+          "endMs": 18654.916
         },
         {
-          "text": "tudo",
-          "startMs": 7737.5,
-          "endMs": 8075
+          "text": "Deus",
+          "startMs": 18668.458,
+          "endMs": 18940.208
+        }
+      ]
+    },
+    {
+      "startMs": 18953.791,
+      "endMs": 19524.457,
+      "words": [
+        {
+          "text": "o",
+          "startMs": 18953.791,
+          "endMs": 19076.082
         },
         {
           "text": "que",
-          "startMs": 8087.5,
-          "endMs": 8175
+          "startMs": 19089.666,
+          "endMs": 19211.957
+        },
+        {
+          "text": "dói",
+          "startMs": 19225.541,
+          "endMs": 19524.457
         }
       ]
     },
     {
-      "startMs": 8187.5,
-      "endMs": 8887.5,
+      "startMs": 19918.458,
+      "endMs": 20828.833,
       "words": [
         {
-          "text": "é",
-          "startMs": 8187.5,
-          "endMs": 8250
+          "text": "e",
+          "startMs": 19918.458,
+          "endMs": 20027.166
         },
         {
-          "text": "bom",
-          "startMs": 8262.5,
-          "endMs": 8462.5
+          "text": "confiar",
+          "startMs": 20040.75,
+          "endMs": 20570.625
         },
         {
-          "text": "precisa",
-          "startMs": 8475,
-          "endMs": 8887.5
+          "text": "nele",
+          "startMs": 20584.25,
+          "endMs": 20828.833
         }
       ]
     },
     {
-      "startMs": 8900,
-      "endMs": 9875,
+      "startMs": 20842.375,
+      "endMs": 21494.541,
       "words": [
         {
-          "text": "fazer",
-          "startMs": 8900,
-          "endMs": 9187.5
+          "text": "mesmo",
+          "startMs": 20842.375,
+          "endMs": 21263.583
         },
         {
-          "text": "sentido",
-          "startMs": 9200,
-          "endMs": 9662.5
+          "text": "quando",
+          "startMs": 21277.166,
+          "endMs": 21453.791
         },
         {
-          "text": "para",
-          "startMs": 9675,
-          "endMs": 9875
+          "text": "a",
+          "startMs": 21467.375,
+          "endMs": 21494.541
         }
       ]
     },
     {
-      "startMs": 9887.5,
-      "endMs": 10762.5,
+      "startMs": 21508.166,
+      "endMs": 22730.958,
       "words": [
         {
-          "text": "ser",
-          "startMs": 9887.5,
-          "endMs": 10050
+          "text": "resposta",
+          "startMs": 21508.166,
+          "endMs": 22105.999
         },
         {
-          "text": "confiável",
-          "startMs": 10062.5,
-          "endMs": 10762.5
+          "text": "não",
+          "startMs": 22119.583,
+          "endMs": 22350.541
+        },
+        {
+          "text": "muda",
+          "startMs": 22364.125,
+          "endMs": 22730.958
         }
       ]
     }
   ],
   "soundtrack": {
-    "src": "cache/739b1d9539d822f1.mp3",
-    "credit": "\"Dunes\" by Andrewkn is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
-    "offsetMs": 45000,
-    "volume": 0.292
+    "src": "cache/68320d36fcbcbbf7.mp3",
+    "credit": "\"Gentle beautiful piano music that is ideal for emotional, sad, and other scenes.\" by kjartan_abel is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/.",
+    "offsetMs": 16677,
+    "volume": 0.138
   }
 }
