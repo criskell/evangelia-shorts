@@ -8,7 +8,6 @@ import { slugify } from "../domain/slug.ts";
 import type { Theme, Verse } from "../domain/verse.ts";
 import type { AppConfig } from "../infra/config.ts";
 import { createBibleApiGateway } from "../infra/bible/bible-api.ts";
-import { loadVerses } from "../infra/content/verse-repository.ts";
 import { openLibrary } from "../infra/library/sqlite-library.ts";
 import { createOpenverseSearch } from "../infra/music/openverse.ts";
 import { createPexelsSearch } from "../infra/pexels/client.ts";
@@ -43,7 +42,6 @@ export type Studio = {
   readonly workspace: Workspace;
   readonly config: AppConfig;
   readonly library: Library;
-  readonly curatedVerses: () => Promise<Result<readonly Verse[]>>;
   readonly translations: () => Promise<Result<readonly BibleTranslation[]>>;
   readonly books: (
     translation: string,
@@ -136,8 +134,6 @@ export const createStudio = (
     workspace,
     config,
     library: library.value,
-
-    curatedVerses: () => loadVerses(workspace.versesFile),
 
     translations: () => bible.listTranslations(),
 

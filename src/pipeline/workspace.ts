@@ -5,7 +5,6 @@ export type Workspace = {
   readonly publicDirectory: string;
   readonly cacheDirectory: string;
   readonly outputDirectory: string;
-  readonly versesFile: string;
   readonly databaseFile: string;
   readonly envFile: string;
   readonly envExampleFile: string;
@@ -24,7 +23,6 @@ export const resolveWorkspace = (rootDirectory: string): Workspace => {
     publicDirectory,
     cacheDirectory: join(publicDirectory, CACHE_FOLDER_NAME),
     outputDirectory: join(rootDirectory, "out"),
-    versesFile: join(rootDirectory, "content", "verses.json"),
     databaseFile: join(rootDirectory, "data", "library.db"),
     envFile: join(rootDirectory, ".env"),
     envExampleFile: join(rootDirectory, ".env.example"),

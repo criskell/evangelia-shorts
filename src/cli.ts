@@ -7,7 +7,6 @@ import { createStudio, creditsPathFor } from "./core/studio.ts";
 import type { Studio } from "./core/studio.ts";
 import type { Result } from "./domain/result.ts";
 import { fail, succeed } from "./domain/result.ts";
-import { selectVerse } from "./domain/verse-selection.ts";
 import type { Theme, Verse } from "./domain/verse.ts";
 import { THEMES } from "./domain/verse.ts";
 import { loadEnvironmentFile, readConfig } from "./infra/config.ts";
@@ -180,27 +179,6 @@ const resolveLookup = async (
   });
 };
 
-const resolveCurated = async (
-  studio: Studio,
-  values: CliValues,
-  theme: Theme | null,
-  seed: number,
-): Promise<Result<Source>> => {
-  const verses = await studio.curatedVerses();
-
-  if (!verses.ok) {
-    return verses;
-  }
-
-  const verse = selectVerse(
-    verses.value,
-    { theme, reference: values.reference ?? null },
-    seed,
-  );
-
-  return verse.ok ? succeed({ verse: verse.value, translation: null }) : verse;
-};
-
 const writeCredits = async (
   studio: Studio,
   id: string,
@@ -248,7 +226,9 @@ const runGenerate = async (
       ? await resolveFreeText(studio, values, fallbackTheme)
       : values.lookup !== undefined
         ? await resolveLookup(studio, values, fallbackTheme)
-        : await resolveCurated(studio, values, theme.value, seed);
+        : fail(
+            'Pick a verse: --lookup "Mateus 26:39", or --text with --reference.',
+          );
 
   if (!source.ok) {
     return source;
